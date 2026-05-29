@@ -11,11 +11,12 @@ if st.button("Generate Analogy"):
 
     response = requests.post(
         "http://127.0.0.1:8000/analogy",
-        json={
-            "technical_issue": technical_issue
-        }
+        json={"technical_issue": technical_issue}
     )
 
-    data = response.json()
-
-    st.write(data)
+    if response.status_code == 200:
+        data = response.json()
+        st.markdown(data["analogy"])
+    else:
+        st.error(f"API error: {response.status_code}")
+        st.text(response.text)

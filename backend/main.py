@@ -1,6 +1,8 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
 
+from backend.services.analogy_service import generate_analogy
+
 app = FastAPI()
 
 
@@ -10,15 +12,13 @@ class AnalogyRequest(BaseModel):
 
 @app.get("/")
 def root():
-    return {
-        "message": "Technical Analogy Creator API"
-    }
+    return {"message": "Technical Analogy Creator API"}
 
 
 @app.post("/analogy")
 def create_analogy(request: AnalogyRequest):
+    analogy = generate_analogy(request.technical_issue)
 
     return {
-        "received_topic": request.technical_issue,
-        "status": "POST route working"
+        "analogy": analogy
     }
