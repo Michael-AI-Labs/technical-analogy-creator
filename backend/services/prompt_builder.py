@@ -1,6 +1,10 @@
-def build_prompt(topic: str) -> str:
+def build_prompt(
+    topic: str,
+    mode: str
+):
     return f"""
-Create a technical analogy for:
+
+Create a {mode} technical analogy for:
 
 {topic}
 
