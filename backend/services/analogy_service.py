@@ -1,14 +1,7 @@
+from backend.services.prompt_builder import build_prompt
+from backend.services.openai_service import generate_response
+
+
 def generate_analogy(topic: str, mode: str) -> str:
-    return f"""
-## Analogy
-
-Imagine {topic} is like a busy restaurant.
-
-## Mapping
-
-Workers are trying to update the same order at the same time.
-
-## Takeaway
-
-Coordination is needed to avoid conflicts.
-"""
+    prompt = build_prompt(topic, mode)
+    return generate_response(prompt)
