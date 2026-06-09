@@ -1,29 +1,21 @@
-import os
-from functools import lru_cache
-
 from openai import OpenAI
-
-
-DEFAULT_MODEL = os.getenv("OPENAI_MODEL", "gpt-5")
 
 
 class OpenAIServiceError(RuntimeError):
     pass
 
 
-@lru_cache(maxsize=1)
-def get_client() -> OpenAI:
-    return OpenAI()
+client = OpenAI()
 
 
-def generate_response(prompt: str, model: str = DEFAULT_MODEL) -> str:
+def generate_response(prompt: str) -> str:
     try:
-        response = get_client().responses.create(
-            model=model,
+        response = client.responses.create(
+            model="gpt-5",
             input=prompt,
-            timeout=30,
         )
-    except Exception as exc:
-        raise OpenAIServiceError("OpenAI request failed") from exc
 
-    return response.output_text
+        return response.output_text
+
+    except Exception as error:
+        raise OpenAIServiceError(f"OpenAI service error: {error}") from error
