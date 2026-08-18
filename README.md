@@ -16,20 +16,20 @@ Enter a technical topic or problem, choose an analogy mode, and the app generate
 
 The application supports five explanation styles:
 
-* **Beginner** — accessible explanations for people new to the topic
-* **Developer** — analogies framed for software developers
-* **Architecture** — system-level and architectural perspectives
-* **Executive** — concise, business-oriented explanations
-* **Story** — narrative-style analogies designed to make concepts memorable
+- **Beginner** — accessible explanations for people new to the topic
+- **Developer** — analogies framed for software developers
+- **Architecture** — system-level and architectural perspectives
+- **Executive** — concise, business-oriented explanations
+- **Story** — narrative-style analogies designed to make concepts memorable
 
 ## Tech Stack
 
-* **Python 3.13+**
-* **FastAPI** — backend API
-* **Streamlit** — local user interface
-* **OpenAI Responses API** — analogy generation
-* **uv** — environment and dependency management
-* **pytest** — testing
+- **Python 3.13+**
+- **FastAPI** — backend API
+- **Streamlit** — local user interface
+- **OpenAI Responses API** — analogy generation
+- **uv** — environment and dependency management
+- **pytest** — testing
 
 ## Project Structure
 
@@ -137,13 +137,13 @@ uv run pytest
 
 This project demonstrates several practical AI application patterns:
 
-* separating an AI application into frontend and backend layers
-* using FastAPI as an API boundary
-* integrating the OpenAI Responses API
-* creating reusable prompt-generation logic
-* adapting AI output for different audiences
-* testing and refining a small AI application locally
-* packaging the project as a readable technical portfolio example
+- separating an AI application into frontend and backend layers
+- using FastAPI as an API boundary
+- integrating the OpenAI Responses API
+- creating reusable prompt-generation logic
+- adapting AI output for different audiences
+- testing and refining a small AI application locally
+- packaging the project as a readable technical portfolio example
 
 ## Public Demo
 
