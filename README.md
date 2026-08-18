@@ -60,7 +60,7 @@ Clone the repository and install the project dependencies with `uv`.
 uv sync
 ```
 
-### Start the FastAPI backend
+### Start the FastAPI Backend
 
 From the repository root:
 
@@ -74,7 +74,7 @@ The API will run locally at:
 http://127.0.0.1:8000
 ```
 
-### Start the Streamlit frontend
+### Start the Streamlit Frontend
 
 Open a second terminal from the repository root:
 
@@ -145,17 +145,11 @@ This project demonstrates several practical AI application patterns:
 - testing and refining a small AI application locally
 - packaging the project as a readable technical portfolio example
 
-## Public Demo
-
-A separate OpenAI Site version of the Technical Analogy Creator can be used as a lightweight public demonstration when a shareable live experience is useful.
-
-The GitHub repository remains the primary technical record of the project.
-
 ## Status
 
 **Completed portfolio project**
 
-The local FastAPI and Streamlit application is functional, tested, and documented. Public deployment is optional rather than required.
+The local FastAPI and Streamlit application is functional, tested, and documented.
 
 ## Michael AI Labs
 
